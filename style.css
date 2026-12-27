@@ -1,0 +1,61 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f0f4ff;
+}
+
+h1 {
+  font-size: 26px;
+  color: #1d4ed8;
+}
+h2 {
+  color: #15803d;
+}
+#tombol {
+  font-size: 16px;
+  background: #1d4ed8;
+  color: white;
+    border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+#pesan {
+  color:red
+}
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.kartu {
+  background: white;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+body.gelap {
+  background: black;
+  color: #e2e8f0;
+}
+
+body.gelap .kartu {
+  background: #1e293b;
+}
+
+body.gelap h1,
+body.gelap a {
+  color: #93c5fd;
+}
+
+body.gelap h2 {
+  color: #4ade80;
+}
