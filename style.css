@@ -9,7 +9,7 @@ h1 {
   color: #1d4ed8;
 }
 h2 {
-  color: #15803d;
+  color:#1d4ed8
 }
 #tombol {
   font-size: 16px;
@@ -57,5 +57,5 @@ body.gelap a {
 }
 
 body.gelap h2 {
-  color: #4ade80;
+  color: #1d4ed8;
 }
