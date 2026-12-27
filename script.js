@@ -7,7 +7,7 @@ tombol.addEventListener("click", function () {
     tombol.textContent = "Sembunyikan";
   } else {
     pesan.textContent = "";
-    tombol.textContent = "Klik";
+    tombol.textContent = "Sapa Saya";
   }
 });
 const tema = document.getElementById("tema");
